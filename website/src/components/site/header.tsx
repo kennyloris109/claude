@@ -3,7 +3,7 @@ import { Menu } from "lucide-react"
 import { Sheet, SheetClose, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { cn } from "@/lib/utils"
 import { EMAIL, PHONE, PHONE_DISPLAY } from "@/content"
-import { FlagMark } from "./flags"
+import { Logo } from "./logo"
 
 const links = [
   { href: "#services", label: "Ship chandling" },
@@ -39,7 +39,7 @@ export function Header() {
     >
       <div className="mx-auto flex h-16 max-w-[1320px] items-center justify-between gap-4 px-4 sm:px-8">
         <a href="#top" className="flex items-center gap-3 no-underline" aria-label="Ocean Marine Services, back to top">
-          <FlagMark />
+          <Logo tone="auto" onDark={overHero} />
           <span className="font-head text-lg leading-none font-bold tracking-wide whitespace-nowrap sm:text-xl">Ocean Marine Services</span>
         </a>
 
@@ -71,7 +71,7 @@ export function Header() {
           <SheetContent side="right" className="w-[86vw] max-w-sm border-none bg-deep p-0 text-white">
             <div className="flex h-full flex-col px-6 pt-20 pb-8">
               <SheetTitle className="sr-only">Menu</SheetTitle>
-              <FlagMark className="mb-6" />
+              <Logo tone="white" className="mb-6 h-12 w-auto self-start" />
               <nav aria-label="Mobile" className="flex flex-col">
                 {links.map((l) => (
                   <SheetClose asChild key={l.href}>

@@ -1,4 +1,4 @@
-export const EMAIL = "oceanmarineservices.pk@gmail.com"
+export const EMAIL = "hello@oceanmarine.services"
 // Phone exactly as supplied by the client.
 export const PHONE = "+92320208896"
 export const PHONE_DISPLAY = "+92 320 208896"

@@ -24,7 +24,7 @@ A port-focused chandler built around Karachi Port and Port Qasim, covering provi
 
 ## Operating Context
 
-Quotation requests arrive by email (oceanmarineservices.pk@gmail.com) or phone (+92320208896, as supplied by the client). Office: Office #404, Mehdi Tower, 115-A S.M.C.H.S., Main Shahra-e-Faisal, Karachi 74400. Vessels work to strict schedules; deliveries go alongside or by launch. Supplies are handled under customs, port, airport, airline, environmental and food-safety requirements.
+Quotation requests arrive by email (hello@oceanmarine.services) or phone (+92320208896, as supplied by the client). Office: Office #404, Mehdi Tower, 115-A S.M.C.H.S., Main Shahra-e-Faisal, Karachi 74400. Vessels work to strict schedules; deliveries go alongside or by launch. Supplies are handled under customs, port, airport, airline, environmental and food-safety requirements.
 
 ## Capabilities and Constraints
 
@@ -36,7 +36,7 @@ Name "Ocean Marine Services". Tagline "Reliable Supply. Professional Service. Po
 
 ## Evidence on Hand
 
-Client-supplied copy, plus email, phone and office address supplied by the client. No logo, client names, certifications, statistics or testimonials exist: never invent them.
+Client-supplied copy, plus email, phone and office address supplied by the client. Client logo: navy anchor with a star (website/public/brand). No client names, certifications, statistics or testimonials exist: never invent them.
 
 ## Product Principles
 

@@ -41,7 +41,7 @@ Animations respect the visitor's reduced-motion setting.
 
 ## Contact form
 
-There is no server. "Email this request" opens the visitor's email app addressed to oceanmarineservices.pk@gmail.com with the request filled in; "Copy request" copies the same text.
+There is no server. "Email this request" opens the visitor's email app addressed to hello@oceanmarine.services with the request filled in; "Copy request" copies the same text.
 
 ## Image credits
 
@@ -58,4 +58,3 @@ Each image in `public/images` has a `.json` sidecar recording its exact source. 
 ## To replace with your own material
 
 - Your own photos of deliveries, launches, stores and staff (swap files in `public/images` and update `src/content.ts`).
-- A logo, if you have one. The header currently uses the O-M-S signal flags as the mark.

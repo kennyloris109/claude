@@ -1,5 +1,5 @@
 import { ADDRESS_LINES, EMAIL, MAPS_URL, PHONE, PHONE_DISPLAY, credits } from "@/content"
-import { FlagMark } from "./flags"
+import { Logo } from "./logo"
 
 export function Footer() {
   return (
@@ -7,7 +7,7 @@ export function Footer() {
       <div className="mx-auto max-w-[1320px] px-4 sm:px-8">
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr]">
           <div>
-            <FlagMark />
+            <Logo tone="white" className="h-16" />
             <p className="mt-5 font-display text-[clamp(2.6rem,6vw,4.5rem)] leading-[0.9] font-extrabold uppercase">
               Ocean Marine Services
             </p>
